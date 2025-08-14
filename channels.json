@@ -1,0 +1,36 @@
+[
+  {
+    "id": "cat-lobby",
+    "name": "🏠 Lobby",
+    "type": "category",
+    "children": [
+      {
+        "id": "voice-lounge",
+        "name": "🔊 Lounge",
+        "type": "voice"
+      },
+      {
+        "id": "voice-music",
+        "name": "🔊 Music",
+        "type": "voice"
+      }
+    ]
+  },
+  {
+    "id": "cat-games",
+    "name": "🎮 Games",
+    "type": "category",
+    "children": [
+      {
+        "id": "voice-valorant",
+        "name": "🔊 Valorant",
+        "type": "voice"
+      },
+      {
+        "id": "voice-fps",
+        "name": "🔊 FPS",
+        "type": "voice"
+      }
+    ]
+  }
+]

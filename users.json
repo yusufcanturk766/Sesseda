@@ -1,0 +1,17 @@
+[
+  {
+    "username": "admin",
+    "passwordHash": "$2b$12$DSbqoN45O5DYQr30uM.OVecy/M0x6icBkt9/G.jLm2M3iIHSmkpT6",
+    "admin": true,
+    "avatarUrl": "",
+    "status": "online",
+    "accent": "#7c3aed",
+    "about": "Sunucu y\u00f6neticisi",
+    "friends": [],
+    "requests": {
+      "incoming": [],
+      "outgoing": []
+    },
+    "createdAt": "2025-08-14T00:00:00Z"
+  }
+]
